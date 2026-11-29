@@ -347,3 +347,15 @@ Also verify whether or not every hyperlink on that micro-directory web page whos
 Finally, identify any discrepancies you notice while fulfilling this request.
 
 (This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
+
+ChatGPT:
+
+[Worked for 2m 33s]
+
+The live micro-directory lists **466 of 467 repository files**. All 466 listed raw links display the full URL and serve the file they name. All **41 `(*)` links** returned HTTP 200 and served HTML identical to the adjacent raw file, including the November 26 page flagged in the previous audit. [Live micro-directory](https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/) · [Audited commit `2c51738ba325`](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/tree/2c51738ba325c28393048a846b8be7ac256417da)
+
+1. **One raw link is missing.** `karbytes_in_its_burrow_25november2026_p0.mp4` is in the repository, and its raw URL works. Its entry belongs between `karbytes_in_its_burrow_19november2026_p1.jpg` and `karbytes_in_its_burrow_27november2026_p0.mp4`. [Raw video](https://raw.githubusercontent.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/main/karbytes_in_its_burrow_25november2026_p0.mp4) · [Insertion point](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/blob/2c51738ba325c28393048a846b8be7ac256417da/index.html#L332)
+
+2. **Four entries are out of order.** The `karbytes_in_the_big_green_thing_in_karbytes_15november2026_*` block appears before the November 27 media entries. GitHub places that block immediately after `karbytes_in_the_big_green_thing_27november2026_p6.mp4`. Moving the block and inserting the missing video would make the entire list match GitHub’s order. [Affected rows](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/blob/2c51738ba325c28393048a846b8be7ac256417da/index.html#L394)
+
+I verified 152 complete files against their Git hashes. For the 314 larger files, I matched byte ranges, total sizes, and ETags against the audited snapshot.
