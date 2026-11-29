@@ -1,7 +1,7 @@
 /**
  * file: chatgpt_karbytes_17november2026_p1.txt
  * type: plain-text
- * date: 26_NOVEMBER_2026
+ * date: 28_NOVEMBER_2026
  * author: karbytes
  * license: PUBLIC_DOMAIN
  */
@@ -325,3 +325,25 @@ I found two discrepancies.
 2. **The November 26 starred page serves an older revision.** The live page has one extra visible `<` from line 514 of the deployed HTML. The current raw file removes that character. The other 36 starred pages matched their adjacent raw HTML byte for byte. [Live November 26 page](https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/unlisted_web_page_chatgpt_karbytes_26november2026_a0.html) · [Current source](https://github.com/karlinarayberinger/KARLINA_OBJECT_extension_pack_82/blob/7ba4fa58621ef77494cdc29f8e1bbcce2852d08b/unlisted_web_page_chatgpt_karbytes_26november2026_a0.html#L514)
 
 I verified 146 complete files against their Git hashes and matched byte ranges, total sizes, and ETags for the other 297 against the audited commit.
+
+karbytes:
+
+Just checking in...
+
+From my current vantage it is within five minutes of 6:09PM Pacific Standard Time on 28_NOVEMBER_2026 and I am localized to The Burrow in front of my Ubuntu operating system laptop computer.
+
+ChatGPT:
+
+Check-in received, karbytes. You’re at The Burrow in front of your Ubuntu laptop, within five minutes of 6:09 PM PST on 28 November 2026.
+
+karbytes:
+
+Examine the following micro-directory web page to determine whether or not each hyperlink which is supposed to link to a raw GitHub file inside of the GitHub repository named KARLINA_OBJECT_extension_pack_82 actually links to the correct file (and ensure that every file inside of that GitHub repository has a corresponding full-URL hyperlink on that micro-directory web page):
+
+https://karlinarayberinger.github.io/KARLINA_OBJECT_extension_pack_82/
+
+Also verify whether or not every hyperlink on that micro-directory web page whose visible text is simply an asterisk enclosed in parentheses links to the correct web page.
+
+Finally, identify any discrepancies you notice while fulfilling this request.
+
+(This time favor constraining the response to in-conversation text only instead of generating a downloadable markdown file).
